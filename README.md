@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently Working with GoLang and gRPC Backend Development.</br></br>
 - 🤔 I’m interested in learning NextJS, AWS and Docker and Microservices.</br></br>
-- 👨‍💻 Infromation Technology Undergrad Student.</br></br>
+- 👨‍💻 Infromation Technology.</br></br>
 - 📫 How to reach me : [**suyashpandeyofficial@gmail.com**](mailto:suyashpandeyofficial@gmail.com) </br></br>
 - 🔗 Linkedin : [**@suyashpandey30**](https://linkedin.com/in/suyashpandey30) </br></br>
 
