@@ -13,10 +13,10 @@
 ## Stack
 
 - **Languages:** Go (production), Java (DSA, LLD / machine coding)
-- **Data & messaging:** PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge
+- **Data & Messaging:** PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge
 - **Infra:** Docker, gRPC, GitHub Actions
-- **Payments:** payment gateway integrations, x402, stablecoin payments
-- **AI tooling:** MCP servers, multi-agent pipelines, agent orchestration tooling, AI coding agents
+- **Payments:** Payment Gateway Integrations, x402, Stablecoin Payments
+- **AI Tooling:** MCP Servers, Multi-Agent Pipelines, Agent Orchestration Tooling, AI Coding Agents
 
 ## Currently digging into
 
