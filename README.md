@@ -1,41 +1,31 @@
+# Hi, I'm Suyash 👋
 
-<h1 align="left">Hi, Suyash here👋</br></h1>
+Backend engineer. I build payment systems, distributed services, and agentic AI tooling that does real engineering work.
+I've built agentic code-generation pipelines and a local testing platform (CLI + MCP server) that lets agents test their own changes.
 
-- 🌱 I’m currently Working with GoLang and gRPC Backend Development.</br></br>
-- 🤔 I’m interested in learning NextJS, AWS and Docker and Microservices.</br></br>
-- 👨‍💻 Infromation Technology.</br></br>
-- 📫 How to reach me : [**suyashpandeyofficial@gmail.com**](mailto:suyashpandeyofficial@gmail.com) </br></br>
-- 🔗 Linkedin : [**@suyashpandey30**](https://linkedin.com/in/suyashpandey30) </br></br>
+<sub>Currently at Tazapay.</sub>
 
+## Projects
 
+- **AgentPay** *(exploration, testnet only)*: a prototype for exploring x402 agent payments. AI agents pay for APIs per request, and their owners set budgets, policies and approved APIs. Built as a Merchant SDK, an Agent SDK and a platform service, using test USDC on Base Sepolia.
+- **[Agents Panel Discussion](https://marketplace.visualstudio.com/search?term=Agents%20Panel%20Discussion&target=VSCode)**: a VS Code extension where agents with roles (engineer, staff engineer, VP, DevOps) debate a tech design and converge on an approach.
 
+## Stack
 
+| | |
+|---|---|
+| **Languages** | Go (production), Java (DSA, LLD / machine coding) |
+| **Data & messaging** | PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge |
+| **Infra** | Docker, gRPC, GitHub Actions |
+| **Payments** | Payment gateway integrations, x402, USDC / Base Sepolia |
+| **AI tooling** | MCP servers, multi-agent pipelines, Claude Code |
 
-<p align="center"><img  src="https://github-readme-stats.vercel.app/api/top-langs?username=javapanda30&show_icons=true&locale=en&layout=pie&theme=neon" alt="suyashpandey30" /></p>
+## Currently digging into
 
-<h2 align="center">Languages and Tools:</h2>
-<p align="center"> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-</p>
+- System design (HLD / LLD): rate limiting, idempotency and retries in payment flows
+- Agentic payments: wallet management and spend controls for autonomous agents
 
+## Reach me
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://linkedin.com/in/suyashpandey30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="suyashpandey30" height="30" width="40" /></a>
-
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=JavaPanda30&label=Profile%20Visits&color=0e75b6&style=neon" alt="ProfileVisits" /> </p>
-
-</p>
+- 📫 [suyashpandeyofficial@gmail.com](mailto:suyashpandeyofficial@gmail.com)
+- 🔗 [LinkedIn: @suyashpandey30](https://linkedin.com/in/suyashpandey30)
