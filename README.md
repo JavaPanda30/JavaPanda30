@@ -16,7 +16,7 @@
 - **Data & messaging:** PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge
 - **Infra:** Docker, gRPC, GitHub Actions
 - **Payments:** payment gateway integrations, x402, stablecoin payments
-- **AI tooling:** MCP servers, multi-agent pipelines, Claude Code
+- **AI tooling:** MCP servers, multi-agent pipelines, agent orchestration tooling, AI coding agents
 
 ## Currently digging into
 
