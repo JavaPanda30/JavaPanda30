@@ -7,7 +7,6 @@ I've built agentic code-generation pipelines and a local testing platform (CLI +
 
 ## Projects
 
-- **AgentPay** *(exploration, testnet only)*: a prototype for exploring x402 agent payments. AI agents pay for APIs per request, and their owners set budgets, policies and approved APIs. Built as a Merchant SDK, an Agent SDK and a platform service, using test USDC on Base Sepolia.
 - **[Agents Panel Discussion](https://marketplace.visualstudio.com/search?term=Agents%20Panel%20Discussion&target=VSCode)**: a VS Code extension where agents with roles (engineer, staff engineer, VP, DevOps) debate a tech design and converge on an approach.
 
 ## Stack
@@ -17,7 +16,7 @@ I've built agentic code-generation pipelines and a local testing platform (CLI +
 | **Languages** | Go (production), Java (DSA, LLD / machine coding) |
 | **Data & messaging** | PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge |
 | **Infra** | Docker, gRPC, GitHub Actions |
-| **Payments** | Payment gateway integrations, x402, USDC / Base Sepolia |
+| **Payments** | Payment gateway integrations |
 | **AI tooling** | MCP servers, multi-agent pipelines, Claude Code |
 
 ## Currently digging into
