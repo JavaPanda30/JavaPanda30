@@ -15,7 +15,7 @@
 - **Languages:** Go (production), Java (DSA, LLD / machine coding)
 - **Data & messaging:** PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge
 - **Infra:** Docker, gRPC, GitHub Actions
-- **Payments:** payment gateway integrations, x402, USDC / Base Sepolia
+- **Payments:** payment gateway integrations, x402, stablecoin payments
 - **AI tooling:** MCP servers, multi-agent pipelines, Claude Code
 
 ## Currently digging into
