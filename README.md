@@ -12,7 +12,7 @@
 
 ## Stack
 
-- **Languages:** Go (production), Java (DSA, LLD / machine coding)
+- **Languages:** Go (Production), Java (DSA, LLD / Machine Coding)
 - **Data & Messaging:** PostgreSQL, Redis, RabbitMQ, AWS SQS, EventBridge
 - **Infra:** Docker, gRPC, GitHub Actions
 - **Payments:** Payment Gateway Integrations, x402, Stablecoin Payments
