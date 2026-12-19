@@ -3,7 +3,7 @@
 - Backend engineer at **Tazapay**
 - I build payment systems, distributed services and agentic AI tooling
 - Built agentic code-generation pipelines
-- Built a dev-testing platform for distributed microservices (CLI + MCP server) that lets agents test their code changes in local loops
+- Built a dev-testing platform for distributed microservices that lets agents test their code changes in local loops, via CLI and MCP tooling around a LocalStack (AWS) build
 
 ## Projects
 
