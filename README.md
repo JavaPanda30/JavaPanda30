@@ -23,6 +23,7 @@ I've built agentic code-generation pipelines and a local testing platform (CLI +
 ## Currently digging into
 
 - System design (HLD / LLD): rate limiting, idempotency and retries in payment flows
+- Scalable, concurrent distributed systems: consistency, partitioning and concurrency patterns
 - Agentic payments: wallet management and spend controls for autonomous agents
 
 ## Reach me
